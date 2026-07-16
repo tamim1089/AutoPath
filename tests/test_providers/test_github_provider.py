@@ -3,8 +3,9 @@
 Uses mocked HTTP responses to avoid live API calls.
 """
 
+from unittest.mock import patch
+
 import pytest
-from unittest.mock import AsyncMock, patch
 
 from core.schemas import KnowledgeObject
 from providers.github.provider import GitHubProvider

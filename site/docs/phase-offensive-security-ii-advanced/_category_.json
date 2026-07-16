@@ -1,0 +1,8 @@
+{
+  "label": "Offensive Security II: Advanced",
+  "position": 8,
+  "link": {
+    "type": "generated-index",
+    "description": "The deep end. Kernel exploitation, network/protocol attacks, malware analysis + development, red team operations. By end of W36 you're at junior security researcher capability \u2014 can find CVEs, run adversary simulations, write detection signatures for your own attacks."
+  }
+}

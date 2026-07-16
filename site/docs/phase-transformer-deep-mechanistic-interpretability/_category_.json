@@ -1,0 +1,8 @@
+{
+  "label": "Transformer Deep + Mechanistic Interpretability",
+  "position": 4,
+  "link": {
+    "type": "generated-index",
+    "description": "Five weeks on the transformer \u2014 not too many. People who've spent four months on transformers still get the details wrong. Includes a dedicated week for mechanistic interpretability since that's where you said you want to go deep. By end of Week 19 you've built a transformer, understood its variants, run interpretability experiments on it."
+  }
+}

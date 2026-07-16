@@ -1,0 +1,8 @@
+{
+  "label": "AI Engineering Layer",
+  "position": 6,
+  "link": {
+    "type": "generated-index",
+    "description": "The application layer where most 'AI engineer' jobs live. Embeddings deep, RAG done seriously, agents as state machines, evals as code. By end of W28 you can build any AI feature responsibly with defensible engineering."
+  }
+}

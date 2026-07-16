@@ -1,0 +1,8 @@
+{
+  "label": "Production AI Systems",
+  "position": 5,
+  "link": {
+    "type": "generated-index",
+    "description": "The highest-leverage block for AI/ML systems jobs. Inference engineers and ML systems engineers are paid the most because the field is genuinely small. Build a real inference engine, optimize it, train distributed, serve in production. By end of W24 you have a vLLM-class system you built."
+  }
+}

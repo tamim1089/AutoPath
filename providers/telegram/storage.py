@@ -6,7 +6,7 @@ SQLite (queryable, avoids duplicates).
 
 import json
 import sqlite3
-from datetime import datetime, timezone
+from datetime import UTC, datetime
 from pathlib import Path
 from typing import Any
 
@@ -87,7 +87,7 @@ class TelegramStorage:
                         msg.get("filename"),
                         msg.get("local_path"),
                         json.dumps(msg, ensure_ascii=False, default=str),
-                        datetime.now(timezone.utc).isoformat(),
+                        datetime.now(UTC).isoformat(),
                     ))
                     conn.commit()
                     return True

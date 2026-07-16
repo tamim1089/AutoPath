@@ -1,0 +1,8 @@
+{
+  "label": "Defensive Security + ML for Security",
+  "position": 10,
+  "link": {
+    "type": "generated-index",
+    "description": "The complementary side. Detection engineering, threat hunting, DFIR, ML applied to security, LLM-assisted SOC. By end of W44 you can stand up a real detection program and use AI as a force-multiplier for defense."
+  }
+}

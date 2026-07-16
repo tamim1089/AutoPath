@@ -4,14 +4,14 @@ These tests mock Telethon to avoid requiring a live connection.
 They validate message normalization, storage, and URL extraction.
 """
 
-from datetime import datetime, timezone
-from unittest.mock import AsyncMock, MagicMock, patch
+from datetime import UTC, datetime
+from unittest.mock import MagicMock
 
 import pytest
 
 from core.schemas import KnowledgeObject
 from providers.telegram.provider import TelegramProvider
-from providers.telegram.utils import extract_urls_from_entities, extract_urls_regex
+from providers.telegram.utils import extract_urls_regex
 
 
 class TestURLUtils:
@@ -47,7 +47,7 @@ class TestTelegramProviderNormalize:
         msg.id = kwargs.get("id", 1)
         msg.text = kwargs.get("text", "Hello world")
         msg.message = msg.text
-        msg.date = kwargs.get("date", datetime.now(timezone.utc))
+        msg.date = kwargs.get("date", datetime.now(UTC))
         msg.sender_id = kwargs.get("sender_id", 12345)
         msg.media = kwargs.get("media", None)
         msg.forward = kwargs.get("forward", None)

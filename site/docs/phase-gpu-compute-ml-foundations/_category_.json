@@ -1,0 +1,8 @@
+{
+  "label": "GPU Compute + ML Foundations",
+  "position": 3,
+  "link": {
+    "type": "generated-index",
+    "description": "Where the AI/ML track begins. Substrate from Block 1 was non-negotiable for taking this seriously. GPU architecture and CUDA, math sufficient for ML, autograd from scratch, neural networks built by hand. By end of Week 14 you've written, in tiny form, the lineage from no model to small transformer."
+  }
+}

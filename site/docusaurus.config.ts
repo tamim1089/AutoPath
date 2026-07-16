@@ -30,14 +30,7 @@ const config: Config = {
           showLastUpdateTime: true,
           showLastUpdateAuthor: true,
         },
-        blog: {
-          showReadingTime: true,
-          feedOptions: {
-            type: ['rss', 'atom'],
-            xslt: true,
-          },
-          editUrl: 'https://github.com/tamim1089/AutoPath/blob/main/site/',
-        },
+        blog: false,
         theme: {
           customCss: './src/css/custom.css',
         },
@@ -64,7 +57,7 @@ const config: Config = {
           position: 'left',
           label: 'Curriculum',
         },
-        {to: '/blog', label: 'Blog', position: 'left'},
+          // {to: '/blog', label: 'Blog', position: 'left'},
         {
           href: 'https://github.com/tamim1089/AutoPath',
           label: 'GitHub',
@@ -78,21 +71,22 @@ const config: Config = {
         {
           title: 'Curriculum',
           items: [
-            {label: 'Phase 0: Onramp', to: '/docs/intro'},
-            {label: 'Phase 1: Substrate', to: '/docs/substrate'},
+            {label: 'Phase 0: Onramp', to: '/docs/phase-week-0-the-onramp'},
+            {label: 'Phase 1: Substrate', to: '/docs/phase-substrate-the-machine-compressed-but-real'},
+            {label: 'Phase 2: GPU + ML', to: '/docs/phase-gpu-compute-ml-foundations'},
+            {label: 'Phase 3: Transformers', to: '/docs/phase-transformer-deep-mechanistic-interpretability'},
+            {label: 'All Phases', to: '/docs'},
           ],
         },
         {
           title: 'Community',
           items: [
-            {label: 'Telegram', href: 'https://t.me/+your-channel'},
             {label: 'GitHub', href: 'https://github.com/tamim1089/AutoPath'},
           ],
         },
         {
           title: 'More',
           items: [
-            {label: 'Blog', to: '/blog'},
             {label: 'GitHub', href: 'https://github.com/tamim1089/AutoPath'},
           ],
         },

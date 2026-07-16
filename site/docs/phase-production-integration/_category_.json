@@ -1,0 +1,8 @@
+{
+  "label": "Production Integration",
+  "position": 11,
+  "link": {
+    "type": "generated-index",
+    "description": "Make it run in the real world. Distributed systems compressed, GPU clouds + containers for AI, performance engineering, production debugging. The 'I can ship this and operate it' block before the capstone."
+  }
+}

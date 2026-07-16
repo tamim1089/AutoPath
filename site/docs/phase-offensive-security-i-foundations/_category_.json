@@ -1,0 +1,8 @@
+{
+  "label": "Offensive Security I: Foundations",
+  "position": 7,
+  "link": {
+    "type": "generated-index",
+    "description": "The cyber track begins. Web exploitation, binary exploitation, reverse engineering, fuzzing. Four weeks isn't enough alone but combined with Block 7 (8 weeks total offensive), you're at a real level \u2014 entry security researcher capability."
+  }
+}
